@@ -1,0 +1,32 @@
+syntax = "proto3";
+option java_multiple_files = true;
+package org.gobblemaps.grpc;
+
+// After any changes in here, perform a build so your IDE can find the generated classes.
+
+service TrafficService {
+  rpc getTrafficData(RouteRequest) returns (TrafficReponse) {}
+}
+
+message Position {
+  int32 x = 1;
+  int32 y = 2;
+}
+
+message RouteRequest {
+  Position source = 1;
+  Position destination = 2;
+  string date = 3;
+}
+
+message RouteSegement{
+   int64 id = 1;
+   float congestionLevel = 2;
+   int32 distance = 3;
+   int32 estimatedDuration = 4;
+}
+
+message TrafficReponse {
+  string date = 1;
+  repeated RouteSegement segments = 2;
+}

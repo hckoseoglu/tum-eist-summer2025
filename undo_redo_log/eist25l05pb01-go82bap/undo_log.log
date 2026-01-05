@@ -1,0 +1,7 @@
+{"action": "delete", "key": "gender"}
+{"action": "delete", "key": "country"}
+{"action": "set", "key": "age", "value": 25}
+{"action": "set", "key": "name", "value": "John"}
+{"action": "set", "key": "city", "value": "New York"}
+{"action": "set", "key": "salary", "value": 50000}
+{"action": "set", "key": "status", "value": "active"}

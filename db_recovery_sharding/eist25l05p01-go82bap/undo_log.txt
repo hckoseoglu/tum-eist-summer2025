@@ -1,0 +1,1 @@
+[{"action": "set", "key": "c", "value": "3"}, {"action": "subtract", "key": "b", "value": "5"}, {"action": "set", "key": "a", "value": "1"}]

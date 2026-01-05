@@ -1,0 +1,16 @@
+
+java_binary(
+    name = "fsk_checker",
+    srcs = ["src/main/java/Main.java"],
+    main_class = "src.main.java.Main",
+    deps = [
+        "//src/main/java/math:date_of_birth",
+        ":movie",
+    ],
+)
+
+java_library(
+    name = "movie",
+    srcs = ["src/main/java/Movie.java"],
+    visibility = ["//visibility:public"],
+)

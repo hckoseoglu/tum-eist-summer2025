@@ -1,0 +1,2 @@
+# Enter missing docker command to build the spaceship image
+docker build -t spaceship

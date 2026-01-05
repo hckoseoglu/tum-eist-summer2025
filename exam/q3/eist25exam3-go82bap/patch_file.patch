@@ -1,0 +1,13 @@
+diff --git a/help.c b/help.c
+index 206f9bf..cdeb065 100644
+--- a/help.c
++++ b/help.c
+@@ -8,6 +8,8 @@ void print_help()
+     printf("shoot          -   start the shooting sequence. A direction can afterwards be specified with wasd/WASD\n");
+     printf("status         -   print the status of the ship\n");
+     printf("recharge       -   increase the current battery level\n");
++    printf("fast_recharge  -   highly increase the current battery level\n");
++    printf("scan           -   report the number of asteroids\n");
+     printf("help           -   show help\n");
+     printf("exit           -   close program\n");
+ }

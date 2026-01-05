@@ -1,0 +1,237 @@
+[46][      debug] Sqlite write daemon: starting up
+[46][      debug] Sqlite write daemon: set up complete, waiting for connections
+[47][      debug] Sqlite write daemon: process starting, pid= 47
+[46][environment] CWD = /eist23l08pb02-exercise
+[46][environment] No .inferconfig file found
+[46][environment] Project root = /eist23l08pb02-exercise
+[46][environment] INFER_ARGS =   @/tmp/args.tmp.bf82d7 --progress-bar-style multiline
+[46][environment] command line arguments:   infer run -- javac
+[46][environment]                           de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java
+[46][environment]                           de/tum/in/ase/eist/restaurant/profitCalculation/dead/Main.java
+[46][environment]                           de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java
+[46][environment] Available memory at startup: 7195 MB
+[46][environment] Active checkers: self-in-block (C/C++/ObjC), parameter-not-null-checked (C/C++/ObjC), starvation (C/C++/ObjC, Java), siof (C/C++/ObjC), racerd (C/C++/ObjC, C#/.Net, Java), pulse (C/C++/ObjC, C#/.Net, Erlang, Hack, Java, Python), liveness (C/C++/ObjC), inefficient-keyset-iterator (Java), fragment-retains-view (Java)
+[46][environment] Scheduler: restart
+[46][environment] Cores used: 8
+[46][environment] Infer version v1.2.0
+[46][environment] Copyright 2009 - present Facebook. All Rights Reserved.
+[46][environment] 
+[46][   progress] Capturing in javac mode...
+[46][      debug] Current working directory: '/eist23l08pb02-exercise'
+[46][      debug] Trying to execute: javac '-J-Duser.language=en' '@/eist23l08pb02-exercise/infer-out/tmp/javac_args.tmp.c8694e' 2>'/eist23l08pb02-exercise/infer-out/tmp/javac.tmp.4f5734.out'
+[46][      debug] *** Success. Logs:
+[46][      debug] Translating 3 source files (3 classes)
+[46][      debug] Global tenv size global_tenv_size_mb: 0
+[46][      debug] done capturing all files
+[46][      debug] GC stats for capture:
+[46][      debug]   minor_words: 2.00248e+06
+[46][      debug]   promoted_words: 372307
+[46][      debug]   major_words: 389074
+[46][      debug]   minor_collections: 2
+[46][      debug]   major_collections: 0
+[46][      debug]   compactions: 0
+[46][      debug]   top_heap_words: 1157632
+[46][      debug]   
+[46][environment] Parallel jobs: 8
+[46][   progress] Found 3 source files to analyze in /eist23l08pb02-exercise/infer-out
+[81][   progress] Analysing block of 200 procs, starting with int BusinessSoftwareEngineer.getBalance()
+[76][   progress] Analysing block of 200 procs, starting with WorkingDay.<init>(BusinessSoftwareEngineer)
+[82][   progress] Analysing block of 200 procs, starting with void WorkingDay.run()
+[75][   progress] Analysing block of 200 procs, starting with void BusinessSoftwareEngineer.setPartner(BusinessSoftwareEngineer)
+[78][   progress] Analysing block of 200 procs, starting with void BusinessSoftwareEngineer.addMoney(int)
+[79][   progress] Analysing block of 200 procs, starting with String BusinessSoftwareEngineer.getName()
+[80][   progress] Analysing block of 200 procs, starting with void BusinessSoftwareEngineer.sellDish(int)
+[77][   progress] Analysing block of 200 procs, starting with void Main.main(String[])
+[80][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/Main.java starting
+[80][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/Main.java DONE
+[80][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java starting
+[80][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java DONE
+[80][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java starting
+[80][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java DONE
+[80][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java starting
+[81][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java starting
+[81][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java DONE
+[78][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java starting
+[78][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java DONE
+[76][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/Main.java starting
+[76][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/Main.java DONE
+[80][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java DONE
+[75][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java starting
+[75][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java DONE
+[75][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java starting
+[75][   progress] de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java DONE
+[46][      debug] Backend stats:
+[46][      debug]   summary_file_try_load= 107
+[46][      debug]   summary_read_from_disk= 18
+[46][      debug]   summary_cache_hits= 85 (44%)
+[46][      debug]   summary_cache_misses= 107
+[46][      debug]   ondemand_procs_analyzed= 10
+[46][      debug]   proc_locker_lock_time_user= 0.00500300
+[46][      debug]   proc_locker_lock_time_sys= 0.00286700
+[46][      debug]   proc_locker_lock_time_wall= 0.05933188
+[46][      debug]   proc_locker_lock_time_oncpu_pct= 13%
+[46][      debug]   proc_locker_unlock_time_user= 0.00088400
+[46][      debug]   proc_locker_unlock_time_sys= 0.00013900
+[46][      debug]   proc_locker_unlock_time_wall= 0.01128096
+[46][      debug]   proc_locker_unlock_time_oncpu_pct= 9%
+[46][      debug]   restart_scheduler_useful_time_user= 1.00238300
+[46][      debug]   restart_scheduler_useful_time_sys= 0.09646500
+[46][      debug]   restart_scheduler_useful_time_wall= 1.42910529
+[46][      debug]   restart_scheduler_useful_time_oncpu_pct= 77%
+[46][      debug]   restart_scheduler_total_time_user= 1.05822200
+[46][      debug]   restart_scheduler_total_time_sys= 0.10244100
+[46][      debug]   restart_scheduler_total_time_wall= 1.49786446
+[46][      debug]   restart_scheduler_total_time_oncpu_pct= 77%
+[46][      debug]   pulse_aliasing_contradictions= 0
+[46][      debug]   pulse_args_length_contradictions= 0
+[46][      debug]   pulse_captured_vars_length_contradictions= 0
+[46][      debug]   pulse_disjuncts_dropped= 0
+[46][      debug]   pulse_interrupted_loops= 1
+[46][      debug]   pulse_summaries_contradictions= 0
+[46][      debug]   pulse_summaries_unsat_for_caller= 4
+[46][      debug]   pulse_summaries_unsat_for_caller_percent= 40
+[46][      debug]   pulse_summaries_with_some_unreachable_nodes= 0
+[46][      debug]   pulse_summaries_with_some_unreachable_nodes_percent= 0
+[46][      debug]   pulse_summaries_with_some_unreachable_returns= 0
+[46][      debug]   pulse_summaries_with_some_unreachable_returns_percent= 0.0%
+[46][      debug]   pulse_summaries_count= [0 -> 1, 1 -> 9]
+[46][      debug]   pulse_summaries_total_disjuncts= 9
+[46][      debug]   pulse_summaries_count_0_continue_program= 1
+[46][      debug]   pulse_summaries_count_0_percent= 10
+[46][      debug]   topl_reachable_calls= 0
+[46][      debug]   timeouts= 0
+[46][      debug]   timings= timings for fragment-retains-view:
+[46][      debug]     p10: 0.000001s p20: 0.000016s p30: 0.000026s p40: 0.000031s
+[46][      debug]     p50: 0.000032s p60: 0.000035s p70: 0.000039s p80: 0.000050s
+[46][      debug]     p90: 0.000071s p95: 0.000081s p96: 0.000081s p97: 0.000081s
+[46][      debug]     p98: 0.000081s p99: 0.000081s p99.9: 0.000081s p99.99: 0.000081s 
+[46][      debug]   timings for inefficient-keyset-iterator:
+[46][      debug]     p10: 0.000109s p20: 0.000377s p30: 0.000690s p40: 0.000805s
+[46][      debug]     p50: 0.000832s p60: 0.000876s p70: 0.000960s p80: 0.001520s
+[46][      debug]     p90: 0.002091s p95: 0.002169s p96: 0.002169s p97: 0.002169s
+[46][      debug]     p98: 0.002169s p99: 0.002169s p99.9: 0.002169s p99.99: 0.002169s 
+[46][      debug]   timings for pulse:
+[46][      debug]     p10: 0.009311s p20: 0.012146s p30: 0.015226s p40: 0.017072s
+[46][      debug]     p50: 0.022931s p60: 0.030606s p70: 0.034575s p80: 0.039251s
+[46][      debug]     p90: 0.043187s p95: 0.044025s p96: 0.044025s p97: 0.044025s
+[46][      debug]     p98: 0.044025s p99: 0.044025s p99.9: 0.044025s p99.99: 0.044025s 
+[46][      debug]   timings for racerd:
+[46][      debug]     p10: 0.000671s p20: 0.001151s p30: 0.001399s p40: 0.002625s
+[46][      debug]     p50: 0.004281s p60: 0.005055s p70: 0.006050s p80: 0.007251s
+[46][      debug]     p90: 0.009737s p95: 0.011730s p96: 0.011730s p97: 0.011730s
+[46][      debug]     p98: 0.011730s p99: 0.011730s p99.9: 0.011730s p99.99: 0.011730s 
+[46][      debug]   timings for starvation:
+[46][      debug]     p10: 0.000508s p20: 0.001240s p30: 0.002218s p40: 0.002324s
+[46][      debug]     p50: 0.002890s p60: 0.004685s p70: 0.005774s p80: 0.006510s
+[46][      debug]     p90: 0.007391s p95: 0.008689s p96: 0.008948s p97: 0.009121s
+[46][      debug]     p98: 0.009121s p99: 0.009121s p99.9: 0.009121s p99.99: 0.009121s 
+[46][      debug]   timings for preanalysis:
+[46][      debug]     p10: 0.002098s p20: 0.003584s p30: 0.006646s p40: 0.010705s
+[46][      debug]     p50: 0.059220s p60: 0.071295s p70: 0.079924s p80: 0.087343s
+[46][      debug]     p90: 0.092237s p95: 0.092490s p96: 0.092541s p97: 0.092575s
+[46][      debug]     p98: 0.092575s p99: 0.092575s p99.9: 0.092575s p99.99: 0.092575s 
+[46][      debug]   
+[46][      debug]   longest_proc_duration_heap= [
+[46][      debug]   223427us: de/tum/in/ase/eist/restaurant/profitCalculation/dead/Main.java: void Main.main(String[])
+[46][      debug]   184675us: de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java: WorkingDay.<init>(BusinessSoftwareEngineer)
+[46][      debug]   182274us: de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java: int BusinessSoftwareEngineer.getBalance()
+[46][      debug]   181623us: de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java: void BusinessSoftwareEngineer.addMoney(int)
+[46][      debug]   180163us: de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java: void BusinessSoftwareEngineer.setPartner(BusinessSoftwareEngineer)
+[46][      debug]   173815us: de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java: String BusinessSoftwareEngineer.getName()
+[46][      debug]   166136us: de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java: BusinessSoftwareEngineer.<init>(String)
+[46][      debug]   156772us: de/tum/in/ase/eist/restaurant/profitCalculation/dead/Main.java: Main.<init>()
+[46][      debug]   121663us: de/tum/in/ase/eist/restaurant/profitCalculation/dead/BusinessSoftwareEngineer.java: void BusinessSoftwareEngineer.sellDish(int)
+[46][      debug]   15407us: de/tum/in/ase/eist/restaurant/profitCalculation/dead/WorkingDay.java: void WorkingDay.run()
+[46][      debug]   ]
+[46][      debug]   process_times_user= 1.09120900
+[46][      debug]   process_times_sys= 0.11926400
+[46][      debug]   process_times_wall= 2.91565146
+[46][      debug]   process_times_oncpu_pct= 42%
+[46][      debug]   useful_times_user= 1.08890300
+[46][      debug]   useful_times_sys= 0.11683400
+[46][      debug]   useful_times_wall= 1.61222575
+[46][      debug]   useful_times_oncpu_pct= 75%
+[46][      debug]   spec_store_times_user= 0.60592900
+[46][      debug]   spec_store_times_sys= 0.00549600
+[46][      debug]   spec_store_times_wall= 0.93448804
+[46][      debug]   spec_store_times_oncpu_pct= 65%
+[46][      debug]   
+[46][      debug] GC stats for backend_stats.gc_stats_add.:
+[46][      debug]   minor_words: 5.86435e+06
+[46][      debug]   promoted_words: 404251
+[46][      debug]   major_words: 453275
+[46][      debug]   minor_collections: 4
+[46][      debug]   major_collections: 1
+[46][      debug]   compactions: 0
+[46][      debug]   top_heap_words: 9635328
+[46][      debug]   
+[46][      debug] GC stats for backend_stats.gc_stats_max.:
+[46][      debug]   minor_words: 3.67443e+06
+[46][      debug]   promoted_words: 404251
+[46][      debug]   major_words: 416114
+[46][      debug]   minor_collections: 4
+[46][      debug]   major_collections: 1
+[46][      debug]   compactions: 0
+[46][      debug]   top_heap_words: 1531904
+[46][      debug]   
+[46][      debug] Average over 8 processes
+[46][      debug] GC stats for backend_stats.gc_stats_average.:
+[46][      debug]   minor_words: 733043
+[46][      debug]   promoted_words: 50531.4
+[46][      debug]   major_words: 56659.4
+[46][      debug]   minor_collections: 0
+[46][      debug]   major_collections: 0
+[46][      debug]   compactions: 0
+[46][      debug]   top_heap_words: 1204416
+[46][      debug]   
+[46][      debug] Analysis phase finished in 393ms
+[46][      debug] backend_stats.scheduler_process_analysis_time_user= 0.02670100
+[46][      debug] backend_stats.scheduler_process_analysis_time_sys= 0.02425500
+[46][      debug] backend_stats.scheduler_process_analysis_time_wall= 0.39201962
+[46][      debug] backend_stats.scheduler_process_analysis_time_oncpu_pct= 13%
+[46][      debug] GC stats for analysis_scheduler:
+[46][      debug]   minor_words: 670175
+[46][      debug]   promoted_words: 12607
+[46][      debug]   major_words: 333665
+[46][      debug]   minor_collections: 1
+[46][      debug]   major_collections: 2
+[46][      debug]   compactions: 1
+[46][      debug]   top_heap_words: 1531904
+[46][      debug]   
+[46][      debug] GC stats for report:
+[46][      debug]   minor_words: 11703
+[46][      debug]   promoted_words: 0
+[46][      debug]   major_words: 514
+[46][      debug]   minor_collections: 0
+[46][      debug]   major_collections: 0
+[46][      debug]   compactions: 0
+[46][      debug]   top_heap_words: 1531904
+[46][      debug]   
+[46][      debug] GC stats for main_process_full:
+[46][      debug]   minor_words: 5.6536e+06
+[46][      debug]   promoted_words: 1.09256e+06
+[46][      debug]   major_words: 1.47627e+06
+[46][      debug]   minor_collections: 11
+[46][      debug]   major_collections: 3
+[46][      debug]   compactions: 1
+[46][      debug]   top_heap_words: 1531904
+[46][      debug]   
+[47][      debug] Detected 0 spec overwrites.
+[47][      debug] Sqlite write daemon: terminating
+[46][      debug] Sqlite write daemon: waiting for process 47 to finish
+[47][      debug] dbwriter.useful_time_user= 0.06521700
+[47][      debug] dbwriter.useful_time_sys= 0.00485300
+[47][      debug] dbwriter.useful_time_wall= 0.21959179
+[47][      debug] dbwriter.useful_time_oncpu_pct= 32%
+[47][      debug] dbwriter.store_sql_user= 0.00095400
+[47][      debug] dbwriter.store_sql_sys= 0.00045300
+[47][      debug] dbwriter.store_sql_wall= 0.00545467
+[47][      debug] dbwriter.store_sql_oncpu_pct= 26%
+[47][      debug] dbwriter.store_sql_pct= 2%
+[47][      debug] dbwriter.total_time_user= 0.07012900
+[47][      debug] dbwriter.total_time_sys= 0.00909800
+[47][      debug] dbwriter.total_time_wall= 2.01155663
+[47][      debug] dbwriter.total_time_oncpu_pct= 4%
+[47][      debug] [46][      debug] Sqlite write daemon: process 47 terminated
+[46][     result] 
+  No issues found  

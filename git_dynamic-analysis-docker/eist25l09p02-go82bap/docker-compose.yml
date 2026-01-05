@@ -1,0 +1,29 @@
+version: "3.8"
+
+services:
+  employee-manager-postgres:
+    image: postgres:latest
+    container_name: employee-manager-postgres
+    volumes:
+      - employee-manager-data:/var/lib/postgresql/data
+    environment:
+      - POSTGRES_DB=employee-manager
+      - POSTGRES_USER=admin
+      - POSTGRES_PASSWORD=pass
+    ports:
+      - "5432:5432"
+
+  employee-manager-app:
+    build: .
+    container_name: employee-manager-app
+    environment:
+      - DB_SERVER=employee-manager-postgres
+    ports:
+      - "8080:8080"
+    depends_on:
+      - employee-manager-postgres
+    stdin_open: true
+    tty: true
+
+volumes:
+  employee-manager-data:
